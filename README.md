@@ -1,0 +1,1 @@
+Built in 2026 to strengthen coding fundamentals through small, well documented, user friendly assignments focused on clarity and reusability.
